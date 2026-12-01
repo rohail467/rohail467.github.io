@@ -1,0 +1,1448 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rohail Afridi - Computer Science Student & Aspiring Software Developer Portfolio"
+    />
+    <title>
+      Rohail Afridi | Computer Science Student & Aspiring Software Developer
+    </title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container navbar-inner">
+        <!-- Left Brand Group -->
+        <div class="navbar-brand">
+          <div class="brand-initials" aria-hidden="true">RA</div>
+          <div class="brand-text">
+            <span class="brand-name">Rohail Afridi</span>
+            <span class="brand-title">Computer Science Student</span>
+          </div>
+        </div>
+
+        <!-- Center Navigation Links -->
+        <div class="navbar-center">
+          <ul class="nav-links" id="nav-links" role="menubar">
+            <li role="none">
+              <a href="#home" class="nav-link" role="menuitem">Home</a>
+            </li>
+            <li role="none">
+              <a href="#about" class="nav-link" role="menuitem">About</a>
+            </li>
+            <li role="none">
+              <a href="#skills" class="nav-link" role="menuitem">Skills</a>
+            </li>
+            <li role="none">
+              <a href="#projects" class="nav-link" role="menuitem">Projects</a>
+            </li>
+            <li role="none">
+              <a href="#education" class="nav-link" role="menuitem"
+                >Education</a
+              >
+            </li>
+            <li role="none">
+              <a href="#journey" class="nav-link" role="menuitem">Journey</a>
+            </li>
+            <li role="none">
+              <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Mobile hamburger button -->
+          <button
+            class="hamburger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <!-- Right Action Group -->
+        <div class="navbar-right">
+          <!-- Theme Toggle -->
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark/light theme"
+            type="button"
+          >
+            <!-- Sun icon (shown in dark mode) -->
+            <svg
+              class="icon-sun"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <!-- Moon icon (shown in light mode) -->
+            <svg
+              class="icon-moon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <!-- Get in Touch Button -->
+          <a href="#contact" class="btn btn-primary navbar-cta">Get in Touch</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Scroll-to-Top Button -->
+    <button
+      class="scroll-top"
+      id="scrollTop"
+      aria-label="Scroll to top"
+      type="button"
+    >
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <main>
+      <!-- SECTION 1: HERO -->
+      <section id="home" class="section hero" aria-labelledby="home-heading">
+        <div class="container hero-grid">
+          <!-- Left Column -->
+          <div class="hero-content">
+            <p class="hero-kicker">Hello, I'm</p>
+            <h1 id="home-heading" class="hero-title">Rohail Afridi</h1>
+            <p class="hero-subtitle">
+              Computer Science Student
+              <span class="divider" aria-hidden="true">|</span> Aspiring
+              Software Developer
+            </p>
+            <p class="hero-bio">
+              I'm a Computer Science student passionate about software
+              development, problem-solving, and emerging technologies. I enjoy
+              understanding how technology works, developing practical
+              solutions, and continuously expanding my technical knowledge.
+            </p>
+
+            <div class="status-pill" role="status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="status-text"
+                >Current Focus: Software Development & AI</span
+              >
+            </div>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary"
+                >Explore My Work <span aria-hidden="true">→</span></a
+              >
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-value">BS Computer Science</span>
+                <span class="stat-label">3rd Semester</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">C++ · Python · JavaScript</span>
+                <span class="stat-label">Core Languages</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">Peshawar, Pakistan</span>
+                <span class="stat-label">Location</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column - Portrait -->
+          <div class="hero-portrait" aria-hidden="true">
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt=""
+                class="portrait-image"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiByeD0iMTUwIiBmaWxsPSIjMTExZjE5Ii8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjEwMCIgcj0iNDAiIGZpbGw9IiMyZDUyNDMiLz4KPGVsbGlwc2UgY3g9IjE1MCIgY3k9IjI0MCIgcng9IjkwIiByeT0iNjAiIGZpbGw9IiMyZDUyNDMiLz4KPHJlY3QgeD0iNTAiIHk9IjE4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI2MCIgcng9IjMwIiBmaWxsPSIjMmQ1MjQzIi8+Cjwvc3ZnPg==';
+                "
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: ABOUT ME -->
+      <section id="about" class="section about" aria-labelledby="about-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">ABOUT ME</p>
+            <h2 id="about-heading" class="section-title">
+              A foundation built on fundamentals
+            </h2>
+          </header>
+
+          <div class="about-grid">
+            <!-- Left Column - Paragraphs -->
+            <div class="about-content">
+              <p>
+                I am an undergraduate student pursuing a Bachelor of Science in
+                Computer Science, currently in my third semester. My studies
+                have given me a structured grounding in how programs are
+                designed, how data is organised, and how software systems fit
+                together.
+              </p>
+              <p>
+                My programming foundation is in C++, where I have worked through
+                programming fundamentals, object-oriented programming, and data
+                structures. Alongside my coursework, I am learning web
+                development with HTML, CSS, JavaScript and Bootstrap, and
+                backend development with Python, Flask and APIs.
+              </p>
+              <p>
+                I am particularly interested in artificial intelligence and
+                generative AI — how modern models work, and how they can be
+                applied carefully to real problems. I approach learning
+                deliberately: understand the concept first, then practise it by
+                building something small and concrete.
+              </p>
+              <p>
+                My goal is to become a skilled software developer who builds
+                meaningful technology solutions, and to keep improving both my
+                technical ability and my professional discipline as I progress
+                through my degree.
+              </p>
+            </div>
+
+            <!-- Right Column - Metadata Card -->
+            <div class="about-meta">
+              <div class="meta-card">
+                <div class="meta-row">
+                  <span class="meta-label">DEGREE</span>
+                  <span class="meta-value">BS Computer Science</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">ACADEMIC LEVEL</span>
+                  <span class="meta-value">3rd Semester</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">PRIMARY LANGUAGE</span>
+                  <span class="meta-value">C++</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">CURRENT FOCUS</span>
+                  <span class="meta-value">Software Development</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">INTERESTS</span>
+                  <span class="meta-value"
+                    >AI, Web Development, Software Engineering</span
+                  >
+                </div>
+                <div class="meta-row meta-row-last">
+                  <span class="meta-label">LOCATION</span>
+                  <span class="meta-value">Peshawar, Pakistan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: TECHNICAL SKILLS -->
+      <section
+        id="skills"
+        class="section skills"
+        aria-labelledby="skills-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">TECHNICAL SKILLS</p>
+            <h2 id="skills-heading" class="section-title">What I work with</h2>
+            <p class="section-subtitle">
+              Skills are labelled by how I actually use them today — my primary
+              language, technologies I am comfortable with, and areas I am
+              actively learning. No percentages, no inflated claims.
+            </p>
+          </header>
+
+          <div class="skills-grid">
+            <!-- Card 1: Programming Languages -->
+            <article class="skill-card">
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <h3 class="skill-title">Programming Languages</h3>
+              </div>
+              <p class="skill-desc">
+                The languages my coursework and practice are built on.
+              </p>
+              <div class="skill-items">
+                <div class="skill-item">
+                  <span class="skill-name">C++</span>
+                  <span class="skill-badge badge-primary">PRIMARY</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Frontend Development -->
+            <article class="skill-card">
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="3"
+                      width="20"
+                      height="14"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </div>
+                <h3 class="skill-title">Frontend Development</h3>
+              </div>
+              <p class="skill-desc">
+                Building responsive, structured interfaces for the web.
+              </p>
+              <div class="skill-items">
+                <div class="skill-item">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Bootstrap</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Backend Development -->
+            <article class="skill-card">
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="8"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <rect
+                      x="2"
+                      y="14"
+                      width="20"
+                      height="8"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                  </svg>
+                </div>
+                <h3 class="skill-title">Backend Development</h3>
+              </div>
+              <p class="skill-desc">
+                Currently learning how server-side applications and APIs work.
+              </p>
+              <div class="skill-items">
+                <div class="skill-item">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Flask</span>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">REST APIs</span>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: CS Fundamentals -->
+            <article class="skill-card">
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="3"
+                      width="20"
+                      height="14"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                    <line x1="2" y1="9" x2="22" y2="9"></line>
+                  </svg>
+                </div>
+                <h3 class="skill-title">CS Fundamentals</h3>
+              </div>
+              <p class="skill-desc">
+                The core concepts at the centre of my degree.
+              </p>
+              <div class="skill-items">
+                <div class="skill-item">
+                  <span class="skill-name">Object-Oriented Programming</span>
+                  <span class="skill-badge badge-coursework">COURSEWORK</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Data Structures</span>
+                  <span class="skill-badge badge-coursework">COURSEWORK</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Algorithms</span>
+                  <span class="skill-badge badge-studying">STUDYING</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Problem Solving</span>
+                  <span class="skill-badge badge-ongoing">ONGOING</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: Tools & Platforms -->
+            <article class="skill-card">
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="skill-title">Tools & Platforms</h3>
+              </div>
+              <p class="skill-desc">
+                Everyday tools for writing, versioning and experimenting with
+                code.
+              </p>
+              <div class="skill-items">
+                <div class="skill-item">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-badge">COMFORTABLE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-badge badge-daily">DAILY USE</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Jupyter Notebook</span>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6: How I Learn -->
+            <article class="skill-card">
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path
+                      d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+                    ></path>
+                    <polyline points="12 8 12 12 16 12"></polyline>
+                    <path d="M18 12a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path>
+                  </svg>
+                </div>
+                <h3 class="skill-title">How I Learn</h3>
+              </div>
+              <p class="skill-desc">
+                My method matters as much as the tools I pick.
+              </p>
+              <div class="skill-items">
+                <div class="skill-item">
+                  <span class="skill-name">Concept first, then code</span>
+                  <span class="skill-badge badge-habit">HABIT</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name"
+                    >Small, finished practice projects</span
+                  >
+                  <span class="skill-badge badge-habit">HABIT</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Reading documentation</span>
+                  <span class="skill-badge badge-habit">HABIT</span>
+                </div>
+                <div class="skill-item">
+                  <span class="skill-name">Debugging systematically</span>
+                  <span class="skill-badge badge-habit">HABIT</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="skills-footer-note">
+            I am a third-semester student, and this page reflects that honestly:
+            strong coursework foundations in C++, working knowledge of web
+            technologies, and backend and AI topics that I am learning now
+            rather than claiming as expertise.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 4: PROJECTS -->
+      <section
+        id="projects"
+        class="section projects"
+        aria-labelledby="projects-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">PROJECTS</p>
+            <h2 id="projects-heading" class="section-title">
+              Selected work & project directions
+            </h2>
+            <p class="section-subtitle">
+              These entries describe what each project is and what I am building
+              it to learn. Where a public demo or repository is not published
+              yet, it is stated plainly rather than hidden behind a dead link.
+            </p>
+          </header>
+
+          <div class="projects-grid">
+            <!-- Project Card 1: AgentForge -->
+            <article class="project-card" data-project="1">
+              <div class="project-code" aria-hidden="true">
+                <pre><code>// agentforge — prompt pipeline sketch
+const context = buildPrompt(task);
+const reply = await model.generate(context);
+return parseResponse(reply);</code></pre>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-number">PROJECT · 01</span>
+                  <span class="project-status status-development"
+                    >IN DEVELOPMENT</span
+                  >
+                </div>
+                <h3 class="project-title">AgentForge</h3>
+                <p class="project-category">AI / Generative AI</p>
+                <p class="project-desc">
+                  A technology project focused on intelligent AI-powered
+                  functionality and practical applications of modern AI systems.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">APIs</span>
+                  <span class="tag">Generative AI</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn btn-primary project-details" type="button">
+                    View Project Details
+                  </button>
+                  <a
+                    href="https://github.com/rohail467"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                    >GitHub Profile</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 2: AI-Powered Resume Analyzer -->
+            <article class="project-card" data-project="2">
+              <div class="project-code" aria-hidden="true">
+                <pre><code># resume-analyzer — match scoring
+skills = extract_keywords(resume_text)
+score = compare(skills, job_requirements)
+return {"score": score, "gaps": missing}</code></pre>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-number">PROJECT · 02</span>
+                  <span class="project-status status-development"
+                    >IN DEVELOPMENT</span
+                  >
+                </div>
+                <h3 class="project-title">AI-Powered Resume Analyzer</h3>
+                <p class="project-category">
+                  Artificial Intelligence / Web Application
+                </p>
+                <p class="project-desc">
+                  An application designed to analyze resumes, evaluate their
+                  compatibility with job requirements, and provide actionable
+                  improvement suggestions.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Flask</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">NLP Concepts</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn btn-primary project-details" type="button">
+                    View Project Details
+                  </button>
+                  <a
+                    href="https://github.com/rohail467"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                    >GitHub Profile</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 3: E-Commerce Web Application -->
+            <article class="project-card" data-project="3">
+              <div class="project-code" aria-hidden="true">
+                <pre><code><!-- storefront — product grid -->
+<section class="products">
+  {products.map(renderCard)}
+</section></code></pre>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-number">PROJECT · 03</span>
+                  <span class="project-status status-learning"
+                    >LEARNING PROJECT</span
+                  >
+                </div>
+                <h3 class="project-title">E-Commerce Web Application</h3>
+                <p class="project-category">Full-Stack Web Development</p>
+                <p class="project-desc">
+                  A responsive e-commerce web application showcasing product
+                  browsing, organized categories, and essential online shopping
+                  functionality.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Bootstrap</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn btn-primary project-details" type="button">
+                    View Project Details
+                  </button>
+                  <a
+                    href="https://github.com/rohail467"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                    >GitHub Profile</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 4: Additional Projects -->
+            <article class="project-card" data-project="4">
+              <div class="project-code" aria-hidden="true">
+                <pre><code>// next-project — slot reserved
+const nextProject = {
+  title: "To be announced",
+  status: "planning" };</code></pre>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-number">PROJECT · 04</span>
+                  <span class="project-status status-future"
+                    >FUTURE PROJECT</span
+                  >
+                </div>
+                <h3 class="project-title">Additional Projects</h3>
+                <p class="project-category">Coming soon</p>
+                <p class="project-desc">
+                  A reserved space for the next project — most likely a
+                  data-focused or backend project as my coursework progresses
+                  into databases and more advanced topics.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">To be decided</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn btn-primary project-details" type="button">
+                    View Project Details
+                  </button>
+                  <a
+                    href="https://github.com/rohail467"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                    >GitHub Profile</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Details Modal -->
+      <div
+        class="modal"
+        id="projectModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        hidden
+      >
+        <div class="modal-overlay" tabindex="-1"></div>
+        <div class="modal-content">
+          <button
+            class="modal-close"
+            id="modalClose"
+            aria-label="Close modal"
+            type="button"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+          <div class="modal-header">
+            <span class="modal-number" id="modalNumber"></span>
+            <h3 id="modal-title" class="modal-title"></h3>
+            <span class="modal-status" id="modalStatus"></span>
+          </div>
+          <div class="modal-body">
+            <div class="modal-code" id="modalCode" aria-hidden="true"></div>
+            <div class="modal-details">
+              <h4>Problem Statement</h4>
+              <p id="modalProblem"></p>
+              <h4>Key Learning Objectives</h4>
+              <ul id="modalLearning"></ul>
+              <h4>Tech Stack</h4>
+              <div class="modal-tags" id="modalTags"></div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <a
+              href="https://github.com/rohail467"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              >View on GitHub</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 5: EDUCATION -->
+      <section
+        id="education"
+        class="section education"
+        aria-labelledby="education-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">EDUCATION</p>
+            <h2 id="education-heading" class="section-title">
+              Academic background
+            </h2>
+          </header>
+
+          <div class="timeline">
+            <!-- Node 1: BSCS -->
+            <article class="timeline-item timeline-current">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">
+                  Bachelor of Science in Computer Science (BSCS)
+                </h3>
+                <div class="timeline-meta">
+                  <span>[ University Of Peshawar (UOP) ] · 3rd Semester</span>
+                  <span class="badge badge-current">CURRENTLY STUDYING</span>
+                </div>
+                <p class="timeline-desc">
+                  Developing a strong foundation in computer science,
+                  programming, data structures, algorithms, databases, and
+                  software engineering.
+                </p>
+              </div>
+            </article>
+
+            <!-- Node 2: Core Coursework -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Core coursework so far</h3>
+                <div class="timeline-meta">
+                  <span>Degree programme</span>
+                </div>
+                <p class="timeline-desc">
+                  Programming Fundamentals, Object-Oriented Programming, and
+                  Data Structures — the sequence my current C++ skills are built
+                  on — alongside supporting mathematics and computing subjects.
+                </p>
+              </div>
+            </article>
+
+            <!-- Node 3: Ahead in Programme -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Ahead in the programme</h3>
+                <div class="timeline-meta">
+                  <span>Upcoming semesters</span>
+                </div>
+                <p class="timeline-desc">
+                  Deeper study of algorithms, databases, operating systems and
+                  software engineering, which will shape the direction of my
+                  later projects.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: EXPERIENCE / JOURNEY -->
+      <section
+        id="journey"
+        class="section journey"
+        aria-labelledby="journey-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">EXPERIENCE / JOURNEY</p>
+            <h2 id="journey-heading" class="section-title">
+              My learning journey
+            </h2>
+            <p class="section-subtitle">
+              These are learning milestones, presented in the order I travelled
+              through them — not employment experience.
+            </p>
+          </header>
+
+          <div class="timeline">
+            <!-- Item 1: Programming Fundamentals -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Programming Fundamentals</h3>
+                <p class="timeline-desc">
+                  Started with the basics in C++: variables, control flow,
+                  functions and structured problem-solving. This is where
+                  careful, step-by-step thinking about code began.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 2: OOP -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">
+                  Learning Object-Oriented Programming
+                </h3>
+                <p class="timeline-desc">
+                  Moved on to classes, objects, encapsulation, inheritance and
+                  polymorphism — learning to organise code around well-defined
+                  responsibilities rather than long procedural scripts.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 3: Data Structures & Algorithms -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">
+                  Exploring Data Structures & Algorithms
+                </h3>
+                <p class="timeline-desc">
+                  Working with arrays, linked lists, stacks, queues and
+                  introductory algorithm analysis, and learning to judge
+                  solutions by correctness and efficiency, not just output.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 4: Web Development -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Learning Web Development</h3>
+                <p class="timeline-desc">
+                  Built responsive pages and interfaces with HTML5, CSS3,
+                  JavaScript and Bootstrap, including a full e-commerce front
+                  end as a learning project.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 5: AI & Generative AI -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Exploring AI & Generative AI</h3>
+                <p class="timeline-desc">
+                  Studying how modern AI systems work and experimenting with
+                  AI-powered project ideas such as AgentForge and the Resume
+                  Analyzer, using Python and APIs.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 6: Building Practical Projects -->
+            <article class="timeline-item timeline-current">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-title-row">
+                  <h3 class="timeline-title">Building Practical Projects</h3>
+                  <span class="badge badge-current">WHERE I AM NOW</span>
+                </div>
+                <p class="timeline-desc">
+                  Applying each new topic in a small, finished project, and
+                  learning backend development with Python and Flask alongside
+                  my degree.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: CURRENTLY LEARNING -->
+      <section
+        id="learning"
+        class="section learning"
+        aria-labelledby="learning-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">CURRENTLY LEARNING</p>
+            <h2 id="learning-heading" class="section-title">
+              What I'm exploring
+            </h2>
+            <p class="section-subtitle">
+              The topics taking up most of my study time outside the classroom
+              right now.
+            </p>
+          </header>
+
+          <div class="learning-grid">
+            <!-- Card 1: Full-Stack Web Development -->
+            <article class="learning-card">
+              <div class="learning-icon" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="learning-title">Full-Stack Web Development</h3>
+              <p class="learning-desc">
+                Connecting front-end interfaces to real backends, so pages I
+                build can store, process and serve data.
+              </p>
+            </article>
+
+            <!-- Card 2: Artificial Intelligence -->
+            <article class="learning-card">
+              <div class="learning-icon" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"></path>
+                  <path d="M12 6v4"></path>
+                  <path d="M12 14v4"></path>
+                  <path d="M6 12h4"></path>
+                  <path d="M14 12h4"></path>
+                  <path
+                    d="M18.4 4.6a2 2 0 0 1 2.8 0l1.4 1.4a2 2 0 0 1 0 2.8l-1.4 1.4a2 2 0 0 1-2.8 0l-1.4-1.4a2 2 0 0 1 0-2.8z"
+                  ></path>
+                  <path
+                    d="M4.6 18.4a2 2 0 0 1 2.8 0l1.4 1.4a2 2 0 0 1 0 2.8l-1.4 1.4a2 2 0 0 1-2.8 0l-1.4-1.4a2 2 0 0 1 0-2.8z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="learning-title">Artificial Intelligence</h3>
+              <p class="learning-desc">
+                Understanding how AI systems are built and where they genuinely
+                help, beyond the hype around them.
+              </p>
+            </article>
+
+            <!-- Card 3: Generative AI Applications -->
+            <article class="learning-card">
+              <div class="learning-icon" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  ></polygon>
+                </svg>
+              </div>
+              <h3 class="learning-title">Generative AI Applications</h3>
+              <p class="learning-desc">
+                Experimenting with language-model APIs and prompt design through
+                projects like AgentForge.
+              </p>
+            </article>
+
+            <!-- Card 4: Software Engineering -->
+            <article class="learning-card">
+              <div class="learning-icon" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="6" y1="3" x2="6" y2="15"></line>
+                  <line x1="18" y1="3" x2="18" y2="15"></line>
+                  <line x1="6" y1="21" x2="6" y2="9"></line>
+                  <line x1="18" y1="21" x2="18" y2="9"></line>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="3" y1="15" x2="21" y2="15"></line>
+                  <line x1="9" y1="3" x2="9" y2="21"></line>
+                  <line x1="15" y1="3" x2="15" y2="21"></line>
+                </svg>
+              </div>
+              <h3 class="learning-title">Software Engineering</h3>
+              <p class="learning-desc">
+                Version-control habits, clean code structure, and how larger
+                projects are planned and maintained.
+              </p>
+            </article>
+
+            <!-- Card 5: Backend Development -->
+            <article class="learning-card">
+              <div class="learning-icon" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3 class="learning-title">Backend Development</h3>
+              <p class="learning-desc">
+                Learning Python and Flask: routes, request handling, REST APIs
+                and how data moves through an application.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: CONTACT -->
+      <section
+        id="contact"
+        class="section contact"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">CONTACT</p>
+            <h2 id="contact-heading" class="section-title">Let's connect</h2>
+            <p class="section-subtitle">
+              I'm always interested in connecting with developers, learning from
+              experienced professionals, exploring opportunities, and discussing
+              meaningful technology projects.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <!-- Left Column -->
+            <div class="contact-info">
+              <p class="contact-intro">
+                The fastest way to reach me is email. I'm based in Peshawar,
+                Pakistan, and I read every message myself — if you are a fellow
+                student, a developer, or someone with a project in mind, I would
+                be glad to hear from you.
+              </p>
+
+              <div class="contact-cards">
+                <!-- Email -->
+                <a href="mailto:studentuni725@gmail.com" class="contact-card">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                      ></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div class="contact-details">
+                    <span class="contact-label">EMAIL</span>
+                    <span class="contact-value">studentuni725@gmail.com</span>
+                  </div>
+                </a>
+
+                <!-- LinkedIn -->
+                <a
+                  href="https://www.linkedin.com/in/rohail-afridi-b11250361"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card"
+                >
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      ></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-details">
+                    <span class="contact-label">LINKEDIN</span>
+                    <span class="contact-value">rohail-afridi-b11250361</span>
+                  </div>
+                </a>
+
+                <!-- GitHub -->
+                <a
+                  href="https://github.com/rohail467"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card"
+                >
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div class="contact-details">
+                    <span class="contact-label">GITHUB</span>
+                    <span class="contact-value">github.com/rohail467</span>
+                  </div>
+                </a>
+
+                <!-- Location -->
+                <div class="contact-card">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                      ></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-details">
+                    <span class="contact-label">LOCATION</span>
+                    <span class="contact-value">Peshawar, Pakistan</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column - Contact Form -->
+            <div class="contact-form-wrapper">
+              <div class="contact-form-card">
+                <form id="contactForm" class="contact-form" novalidate>
+                  <div class="form-group">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      placeholder="Your name"
+                      required
+                      aria-required="true"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="you@example.com"
+                      required
+                      aria-required="true"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      id="subject"
+                      name="subject"
+                      placeholder="What is this about?"
+                      required
+                      aria-required="true"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="4"
+                      placeholder="Write your message..."
+                      required
+                      aria-required="true"
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-submit">
+                    Send Message
+                  </button>
+                </form>
+                <!-- Confirmation banner -->
+                <div
+                  class="form-success"
+                  id="formSuccess"
+                  role="status"
+                  aria-live="polite"
+                  hidden
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span
+                    >Thank you! Your message has been recorded. You can also
+                    reach me directly at studentuni725@gmail.com.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <p>
+          © 2026 Rohail Afridi · Computer Science Student & Aspiring Software
+          Developer
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
